@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EmailCopyProcessor.Core", "EmailCopyProcessor.Core\EmailCopyProcessor.Core.csproj", "{EB680F6D-F8A3-4714-8EED-F558A690ABE0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EmailCopyProcessor.Console", "EmailCopyProcessor.Console\EmailCopyProcessor.Console.csproj", "{E5F6FDAD-2FF2-40AF-8CA7-04EA3EC7DCF5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EmailCopyProcessor.Tests", "EmailCopyProcessor.Tests\EmailCopyProcessor.Tests.csproj", "{6A21FF55-6953-45A2-A10F-1BD3EBE3100C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EB680F6D-F8A3-4714-8EED-F558A690ABE0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EB680F6D-F8A3-4714-8EED-F558A690ABE0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EB680F6D-F8A3-4714-8EED-F558A690ABE0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EB680F6D-F8A3-4714-8EED-F558A690ABE0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E5F6FDAD-2FF2-40AF-8CA7-04EA3EC7DCF5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E5F6FDAD-2FF2-40AF-8CA7-04EA3EC7DCF5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E5F6FDAD-2FF2-40AF-8CA7-04EA3EC7DCF5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E5F6FDAD-2FF2-40AF-8CA7-04EA3EC7DCF5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6A21FF55-6953-45A2-A10F-1BD3EBE3100C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6A21FF55-6953-45A2-A10F-1BD3EBE3100C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6A21FF55-6953-45A2-A10F-1BD3EBE3100C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6A21FF55-6953-45A2-A10F-1BD3EBE3100C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
