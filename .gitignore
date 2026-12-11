@@ -1,0 +1,19 @@
+## .NET
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Test results
+TestResults/
+coverage/
+*.trx
+
+## IDE and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
